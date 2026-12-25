@@ -1,0 +1,5 @@
+# docker-stacks (marcespo92) local ignores
+.env
+data/
+*.log
+.pytest_cache/
